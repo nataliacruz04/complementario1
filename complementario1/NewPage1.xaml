@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="complementario1.NewPage1"
+             Title="NewPage1">
+    <VerticalStackLayout>
+        <Label
+        Text="Suma!"
+        VerticalOptions="Center"
+        HorizontalOptions="Center" />
+        <Entry x:Name="Entry1" Placeholder="Ingrese número A" />
+        <Entry x:Name="Entry2" Placeholder="Ingrese el numero B" />
+        <Entry x:Name="Entry3" Placeholder="Ingrese número C" />
+        <Entry x:Name="Entry4" Placeholder="Ingrese número D" />
+        <Button Text="Invertir" Clicked="Button_Clicked" />
+        <Label x:Name="numero1" Text="" HorizontalOptions="Center" />
+        <Label x:Name="numero2" Text="" HorizontalOptions="Center"/>
+        <Label x:Name="numero3" Text="" HorizontalOptions="Center"/>
+        <Label x:Name="numero4" Text="" HorizontalOptions="Center"/>
+    </VerticalStackLayout>
+</ContentPage>
